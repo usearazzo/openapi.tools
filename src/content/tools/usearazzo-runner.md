@@ -39,7 +39,9 @@ npm install @usearazzo/runner
 ```js
 import { ArazzoRunner } from '@usearazzo/runner';
 
-const runner = await ArazzoRunner.load('https://usearazzo.com/petstore-order.arazzo.yaml');
+const runner = await ArazzoRunner.load(
+  'https://usearazzo.com/petstore-order.arazzo.yaml'
+);
 const result = await runner.execute('authenticateAndOrderPet', {
   inputs: { username: 'theUser', password: '12345' },
 });

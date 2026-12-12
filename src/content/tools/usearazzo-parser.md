@@ -38,10 +38,12 @@ npm install @usearazzo/parser
 ```
 
 ```js
-import { parseArazzo } from '@usearazzo/parser';
 import { toValue } from '@speclynx/apidom-core';
+import { parseArazzo } from '@usearazzo/parser';
 
-const parseResult = await parseArazzo('https://usearazzo.com/petstore-order.arazzo.yaml');
+const parseResult = await parseArazzo(
+  'https://usearazzo.com/petstore-order.arazzo.yaml'
+);
 const workflow = parseResult.api.workflows.get(0);
 
 toValue(workflow.workflowId); // 'authenticateAndOrderPet'

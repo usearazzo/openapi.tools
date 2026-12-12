@@ -40,9 +40,12 @@ npm install @usearazzo/resolver
 ```js
 import { resolveArazzo } from '@usearazzo/resolver';
 
-const refSet = await resolveArazzo('https://usearazzo.com/petstore-order.arazzo.yaml', {
-  dereference: { strategyOpts: { sourceDescriptions: true } },
-});
+const refSet = await resolveArazzo(
+  'https://usearazzo.com/petstore-order.arazzo.yaml',
+  {
+    dereference: { strategyOpts: { sourceDescriptions: true } },
+  }
+);
 
 refSet.refs.map((ref) => ref.uri);
 // [

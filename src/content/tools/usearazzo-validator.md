@@ -34,7 +34,9 @@ npm install @usearazzo/validator
 ```js
 import { validateURI } from '@usearazzo/validator';
 
-const diagnostics = await validateURI('https://usearazzo.com/petstore-order-broken.arazzo.yaml');
+const diagnostics = await validateURI(
+  'https://usearazzo.com/petstore-order-broken.arazzo.yaml'
+);
 for (const d of diagnostics) {
   console.log(d.range.start.line + 1, d.severity, d.message);
 }
